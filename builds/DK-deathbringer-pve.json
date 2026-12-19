@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "title": "Dragon Deathbringer",
+  "sub": "",
+  "colors": "green,purple,purple",
+  "type": "PVE",
+  "bname": "",
+  "char": "Man of Steel",
+  "credit": "",
+  "cls": "Deathbringer",
+  "desc": "",
+  "virtueCounts": {
+    "Justice": 6,
+    "Devotion": 2
+  },
+  "dual": false,
+  "dark": "84",
+  "mounts": [
+    "",
+    "",
+    ""
+  ],
+  "mountOptShown": false,
+  "steels": [
+    "",
+    "",
+    ""
+  ],
+  "mountEquipVersions": [
+    "Steel Trooper",
+    "Corrupted Curse",
+    "Corrupted Curse"
+  ],
+  "mountSkillTrait": [
+    "Fierce Attack",
+    "Bravery",
+    ""
+  ],
+  "compRace": "Dragon",
+  "fairyRace": "Dragon",
+  "fairyBuff": "HP Buff",
+  "statCaps": [
+    {
+      "n": "Atk Spd",
+      "v": "0.25",
+      "lines": 2
+    },
+    {
+      "n": "Crit Chance",
+      "v": "50%",
+      "lines": 3
+    },
+    {
+      "n": "Evasion",
+      "v": "40%",
+      "lines": 1
+    }
+  ],
+  "statPriority": [
+    {
+      "n": "Lifesteal",
+      "v": "",
+      "lines": 2
+    },
+    {
+      "n": "Racial Dmg (Demon) / Boss Dmg",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Crit Dmg",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Atk %",
+      "v": "",
+      "lines": 6
+    }
+  ],
+  "subs": [
+    {
+      "n": "Dark Knight",
+      "img": "icons/skills/Dark Knight.png"
+    },
+    {
+      "n": "Doomrider",
+      "img": "icons/skills/Doomrider.png"
+    },
+    {
+      "n": "DragonKnight",
+      "img": "icons/skills/DragonKnight.png"
+    }
+  ],
+  "sets": [
+    {
+      "lbl": "Field + Boss (Abyss / Ax21)",
+      "better": false,
+      "tag": "BEST",
+      "slots": [
+        {
+          "n": "Glacial Spear",
+          "s": "Weapon",
+          "t": "Boss",
+          "cat": "boss",
+          "folder": "sss",
+          "img": "icons/items/boss/sss/Glacial Spear.png",
+          "why": "Frozen Heart procs Dragon Breath +300% for 10s. Temper Dragon Breath skill level",
+          "tag": "BEST"
+        },
+        {
+          "n": "Dragon Lord's Crown",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Dragon Lord's Crown.png",
+          "why": "Ancient Breath: Dragon Breath +50% dmg and faster hits at Lv3 (rolls Lv1-3)",
+          "tag": "MUST"
+        },
+        {
+          "n": "Bloodfist",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Bloodfist.png",
+          "why": "Lv2+ (Truthful: any level). Alt: Wind Greaves with amplify 8+, if its 4/4 lines complete your hunter",
+          "tag": "MUST"
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "Stone Skin": 4,
+      "Finding": 2,
+      "Curse": 1,
+      "Vital": 1
+    }
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {
+    "row2": "Power Slash",
+    "row3": "Attack",
+    "row4": "Cavalry Charge",
+    "row5": "Damage Reduction",
+    "row6": "Hyper Flame",
+    "row7": "Death Ground"
+  },
+  "images": {
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Bravery.png",
+    "st0": "icons/mounts/equipment/Horseshoe/Steel Trooper.png",
+    "st1": "icons/mounts/equipment/Saddle/Corrupted Curse.png",
+    "st2": "icons/mounts/equipment/Rein/Corrupted Curse.png",
+    "rn0": "icons/skills/DragonKnight.png"
+  },
+  "bp": {
+    "layout": "a",
+    "clean": true,
+    "tagline": "Bosser that also fields. Abyss and up.",
+    "oneLine": "One hunter that bosses AND fields. Mistilteinn curses an area so every ally deals +15% crit damage inside it, so the whole team hits harder, not just the DK.",
+    "ratings": {
+      "boss": 4,
+      "field": 4,
+      "cost": 5
+    },
+    "reasons": [
+      "Mistilteinn: enemies in the cursed area take +15% crit dmg from everyone.",
+      "Equitation: -20% dmg taken while mounted (the dragon counts).",
+      "Dragon Breath: AoE every 0.4s for 2s, status immune while it runs.",
+      "Same build bosses and fields, so it saves a roster slot."
+    ],
+    "pathNotes": [
+      "Base",
+      "Equitation: -20% dmg taken, Round Slash hits again",
+      "Dragon Breath AoE, status immune",
+      "Team crit-dmg curse"
+    ],
+    "withTxt": "A tank on the same field (HP or Oppositor).",
+    "notWith": "Same field as a Cyclone (same cooldowns, overkill). Still in Chaos? Build a Deadeye first.",
+    "stages": {
+      "chaos": "Don't build yet. Run a Deadeye for bossing.",
+      "abyss": "Start here: Glacial Spear + Bloodfist, cap the 3 stats.",
+      "ax21": "Get the Dragon Lord's Crown. That's the power spike."
+    },
+    "hellfire": "Keep (best first): skill dmg > cooldown > Justice dmg bonus x2 > ATK/DEF/HP all > Evasion Lv1 > Demon/Boss > crit dmg. Only temper 4/4 pieces you'll keep.",
+    "statNote": "Abyss best rolls, world boss weapon not counted (7 pieces). Atk Spd needs 2 lines on MoS/Strong. Field: Demon lines; boss: Boss Dmg lines. Crit Dmg can go higher: Abyss options on necklace + ring (+45 each) and an Abyss weapon (+90).",
+    "version": "v1 · Dec 2026",
+    "footNote": "Sources: guild DK notes, Field Boss #1 DK (Dec 13, 2026), TheGoddess Doom-Dragon-Death card (early 2026).",
+    "sprites": {
+      "m": null,
+      "f": null
+    },
+    "chips": "World Boss, Demon field, Stage: Abyss → Ax21",
+    "patchNote": "Post 2-unique update",
+    "treeNote": "Death Ground adds a 350% AoE tick every 1s while Mistilteinn is up: more field damage than Curse Drinker.",
+    "plan": {
+      "src": "Field Boss #1 DK + guild notes",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "item": "Glacial Spear",
+          "lines": [
+            "!Frozen Heart 15-25%",
+            "Ignore DEF 35-55%",
+            "Monster dmg 25-40%",
+            "ATK 14-26%",
+            "Crit Dmg 25-40%"
+          ],
+          "temper": "Dragon Breath skill",
+          "note": "Frozen Heart: 10s of Dragon Breath +300% and -10% dmg taken. At 0.25 ATK SPD it stays up most of the fight.",
+          "hellfire": "Skill dmg"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Dragon Lord's Crown",
+          "lines": [
+            "!Ancient Breath Lv3",
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Skill cooldown"
+        },
+        {
+          "slot": "Necklace",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit",
+            "Crit Dmg*"
+          ],
+          "temper": "Crit",
+          "hellfire": "Justice dmg bonus x2"
+        },
+        {
+          "slot": "Armor",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "ATK SPD",
+            "ATK*"
+          ],
+          "temper": "Racial",
+          "hellfire": "ATK/DEF/HP all"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Bloodfist",
+          "lines": [
+            "!Bloody Berserk",
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Lifesteal"
+          ],
+          "temper": "Lifesteal",
+          "hellfire": "Evasion Lv1 proc"
+        },
+        {
+          "slot": "Boots",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit"
+          ],
+          "temper": "Evasion",
+          "hellfire": "Demon dmg"
+        },
+        {
+          "slot": "Belt",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK SPD",
+            "Lifesteal",
+            "Boss Dmg*"
+          ],
+          "temper": "ATK SPD",
+          "hellfire": "Crit dmg"
+        },
+        {
+          "slot": "Ring",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Evasion",
+            "Crit Dmg*"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Demon dmg"
+        }
+      ],
+      "targets": [
+        [
+          "Crit",
+          "50%"
+        ],
+        [
+          "ATK SPD",
+          "0.25"
+        ],
+        [
+          "Evasion",
+          "40%"
+        ]
+      ],
+      "mistakes": [
+        "Same field as a Cyclone (same cooldowns, overkill).",
+        "Bloodfist below Lv2 (Truthful: any level is fine).",
+        "Keeping Venom Pike once you have a Glacial Spear."
+      ],
+      "rune": "Dragon Breath Lv8 (Lv6+ is fine: ranked DKs run 6-8)",
+      "virtue": "6 Justice + 2 Devotion: the staple PvE set for fielding and bossing",
+      "swaps": [
+        "No Glacial Spear yet: Venom Pike (World Boss · Hydra, opens after Field Boss Boosted x1)",
+        "No Crown yet: wear Bloodfist + Greaves of Wind (amplify 8+) as your 2 uniques",
+        "No Truthful Bloodfist: regular Bloodfist (Cx1+) works from Lv2"
+      ],
+      "hellfireList": [
+        "Skill dmg",
+        "Skill cooldown",
+        "Justice dmg bonus x2",
+        "ATK/DEF/HP all",
+        "Evasion Lv1 proc",
+        "Demon / Boss dmg",
+        "Crit dmg"
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+/* ── BLUEPRINT LAYOUTS (Quick Guide + Field Manual) ──
+   Loaded by studio.html only. Classic card styles live in card.css. */
+
+/* Layout switcher + clean toggle in the top bar */
+#bp-switch{display:flex;gap:4px;align-items:center;}
+#bp-switch .bpl{font-family:'Cinzel',serif;font-size:8px;color:var(--muted);margin-right:2px;letter-spacing:.3px;}
+#bp-switch .lbtn{background:transparent;border:1px solid var(--border2);color:var(--muted);font-family:'Cinzel',serif;font-size:8px;padding:5px 9px;cursor:pointer;letter-spacing:.4px;}
+#bp-switch .lbtn:hover{border-color:var(--gold);color:var(--gold);}
+#bp-switch .lbtn.on{background:var(--gold);border-color:var(--gold2);color:#08050a;font-weight:700;}
+#bp-clean-wrap,#bp-spr-wrap{display:flex;align-items:center;gap:5px;}
+
+/* Control panel bits */
+.bp-hint{font-family:'Cinzel',serif;font-size:8px;color:#5a4e80;line-height:1.5;}
+.bp-row{display:flex;gap:5px;align-items:center;}
+.bp-row input,.bp-row select{flex:1;min-width:0;}
+.bp-stars{display:flex;gap:6px;}
+.bp-stars > div{flex:1;}
+.bp-sub{border:1px solid var(--border2);background:rgba(0,0,0,.3);padding:6px;display:flex;flex-direction:column;gap:5px;}
+.bp-item{border-top:1px dashed var(--border2);padding-top:5px;display:flex;flex-direction:column;gap:3px;}
+.bp-item:first-child{border-top:none;padding-top:0;}
+.bp-item-name{font-family:'Cinzel',serif;font-size:9px;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:6px;}
+select.bp-sel{background:#100c09;border:1px solid var(--border2);color:var(--text);font-size:11px;padding:3px 4px;}
+
+/* Clean mode: no guild branding on any layout */
+body.bp-clean #badge,
+body.bp-clean #c-crest,
+body.bp-clean #cf{display:none!important;}
+
+/* Shared card shell for the two new layouts */
+.bpcard{position:relative;box-sizing:border-box;background:#100e14;color:#e8e2d4;font-family:Inter,'Segoe UI',sans-serif;display:flex;flex-direction:column;}
+.bpcard *{box-sizing:border-box;}
+.bpcard img{display:block;}
+.bpcard .cz{font-family:Cinzel,serif;}
+.bpcard .gold{color:#d4a030;}
+.bpcard .dim{color:#a89f8c;}
+.bpcard .panel{background:#17141c;border-radius:10px;}
+.bpcard .tag{font-size:11px;font-weight:700;letter-spacing:.5px;}
+.bpcard .tag-BEST{color:#7fcf83;}
+.bpcard .tag-SWAP{color:#d4a030;}
+.bpcard .tag-BUDGET{color:#8fb8ff;}
+.bpcard .tag-MUST{color:#f08a8a;}
+.bpcard .tag-ALT{color:#cbb6ff;}
+.bpcard .ph{background:#221d2a;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#6b6378;font-size:18px;}
+
+/* ── B: Quick Guide (1080 × 1350 portrait) ── */
+#card-qg{width:1080px;min-height:1350px;padding:36px 40px;gap:18px;}
+#card-qg .sec{display:flex;flex-direction:column;gap:10px;}
+#card-qg .sec-h{font-family:Cinzel,serif;font-size:20px;font-weight:700;color:#d4a030;}
+#card-qg .pill{padding:4px 12px;border-radius:99px;background:#2a2238;color:#cbb6ff;white-space:nowrap;}
+#card-qg .pill.cost{background:#3a1c1c;color:#f6a3a3;}
+#card-qg .tile{background:#17141c;border-radius:8px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;}
+#card-qg .tile.par{background:#221a2e;border:1px solid #6b55a0;}
+#card-qg .it{display:flex;gap:10px;align-items:center;}
+#card-qg .it .txt{font-size:13px;line-height:1.4;}
+
+/* ── C: Field Manual (1600 × 940 wide) ── */
+#card-fm{width:1600px;min-height:940px;padding:24px 28px;gap:16px;background:#0e0c11;}
+#card-fm .box{background:#17141c;border:1px solid #2f2838;border-radius:8px;padding:12px;}
+#card-fm .bh{font-family:Cinzel,serif;font-size:15px;font-weight:700;color:#d4a030;}
+#card-fm .node{width:40px;height:40px;border:1px dashed #3a3242;border-radius:4px;overflow:hidden;flex-shrink:0;font-size:8px;color:#8a8294;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;cursor:pointer;}
+#card-fm .node img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated;}
+#card-fm .node.on{border:1px solid #d4a030;}
+#card-fm .node.off{opacity:.35;}
+#card-fm .srow{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #2a2430;padding-bottom:5px;}
+#card-fm .srow:last-child{border-bottom:none;}
+
+/* ── A: Classic+ (1100 × 940) ── */
+#card-a{width:1100px;min-height:940px;padding:22px 26px;gap:14px;background:#0f0d12;}
+/* The old v3 card stays in the page as the data engine (mounts, runes, virtue, tree) but is never shown */
+#card{display:none!important;}
+
+/* Panel: paragon tree pick chips */
+.bp-tree-row{display:flex;align-items:flex-start;gap:8px;}
+.bp-tree-n{font-size:11px;font-weight:600;color:var(--ui-faint,#7a7284);width:42px;flex-shrink:0;padding-top:8px;}
+.bp-tree-opts{display:flex;flex-wrap:wrap;gap:5px;flex:1;}
+.bp-chip{display:inline-flex;align-items:center;gap:6px;font-family:Inter,sans-serif;font-size:12px;font-weight:500;color:var(--ui-text,#ece6da);background:var(--ui-field,#0f0d13);border:1px solid var(--ui-line2,#3a3343);border-radius:7px;padding:4px 9px 4px 4px;cursor:pointer;}
+.bp-chip img{width:24px;height:24px;border-radius:4px;image-rendering:pixelated;}
+.bp-chip:hover{border-color:var(--ui-sub,#a59cb0);}
+.bp-chip.on{background:#2a2238;border-color:#d4a030;color:#fff;font-weight:700;}
+.bp-chip:disabled{cursor:default;opacity:1;}
+
+/* Panel: mount / rune / virtue slot buttons */
+.bp-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;}
+.bp-slots-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.bp-slot{display:flex;align-items:center;gap:8px;text-align:left;font-family:Inter,sans-serif;background:var(--ui-field,#0f0d13);border:1px dashed var(--ui-line2,#3a3343);border-radius:8px;padding:6px;cursor:pointer;min-width:0;color:var(--ui-text,#ece6da);}
+.bp-slot.set{border-style:solid;}
+.bp-slot:hover{border-color:var(--ui-gold,#d4a030);}
+.bp-slot-ic{width:34px;height:34px;flex-shrink:0;border-radius:6px;background:#1a1720;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--ui-faint,#7a7284);overflow:hidden;}
+.bp-slot-ic img{width:100%;height:100%;object-fit:cover;}
+.bp-slot-t{display:flex;flex-direction:column;min-width:0;}
+.bp-slot-l{font-size:10.5px;font-weight:600;color:var(--ui-sub,#a59cb0);text-transform:uppercase;letter-spacing:.04em;}
+.bp-slot-v{font-size:12px;font-weight:600;line-height:1.2;overflow-wrap:anywhere;}

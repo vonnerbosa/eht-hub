@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "title": "Equit Overlord Fielder",
+  "sub": "",
+  "colors": "green,white,purple,white",
+  "type": "PVE",
+  "bname": "",
+  "char": "Man of Steel",
+  "credit": "",
+  "cls": "Overlord",
+  "desc": "",
+  "virtueCounts": {
+    "Justice": 6,
+    "Devotion": 2
+  },
+  "dual": false,
+  "dark": "84",
+  "mounts": [
+    "",
+    "",
+    ""
+  ],
+  "mountOptShown": false,
+  "steels": [
+    "",
+    "",
+    ""
+  ],
+  "mountEquipVersions": [
+    "Steel Trooper",
+    "Corrupted Curse",
+    "Corrupted Curse"
+  ],
+  "mountSkillTrait": [
+    "Fierce Attack",
+    "Bravery",
+    ""
+  ],
+  "compRace": "Dragon",
+  "fairyRace": "Dragon",
+  "fairyBuff": "HP Buff",
+  "statCaps": [
+    {
+      "n": "Atk Spd",
+      "v": "0.25",
+      "lines": 2
+    },
+    {
+      "n": "Crit Chance",
+      "v": "50%",
+      "lines": 3
+    },
+    {
+      "n": "Evasion",
+      "v": "40%",
+      "lines": 1
+    }
+  ],
+  "statPriority": [
+    {
+      "n": "Lifesteal",
+      "v": "",
+      "lines": 2
+    },
+    {
+      "n": "Racial Dmg (Demon)",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Crit Dmg",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Atk %",
+      "v": "",
+      "lines": 6
+    }
+  ],
+  "subs": [
+    {
+      "n": "Dark Knight",
+      "img": "icons/skills/Dark Knight.png"
+    },
+    {
+      "n": "Doomrider",
+      "img": "icons/skills/Doomrider.png"
+    },
+    {
+      "n": "AbyssDefender",
+      "img": "icons/skills/AbyssDefender.png"
+    }
+  ],
+  "sets": [
+    {
+      "lbl": "Set 1 · Field (Abyss / Ax21)",
+      "better": false,
+      "tag": "BEST",
+      "slots": [
+        {
+          "n": "Glacial Spear",
+          "s": "Weapon",
+          "t": "Boss",
+          "cat": "boss",
+          "folder": "sss",
+          "img": "icons/items/boss/sss/Glacial Spear.png",
+          "why": "Frozen Heart boosts Round Slash (2nd hit +150%) and Piercing Thrust (+300%) for 10s. Temper Round Slash skill level",
+          "tag": "BEST"
+        },
+        {
+          "n": "Bloodfist",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Bloodfist.png",
+          "why": "Lv2+ (Truthful: any level)",
+          "tag": "MUST"
+        },
+        {
+          "n": "Greaves of Wind",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Greaves of Wind.png",
+          "why": "Amplify 8+. No move speed lines needed",
+          "tag": ""
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "Stone Skin": 4,
+      "Finding": 2,
+      "Curse": 1,
+      "Vital": 1
+    }
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {
+    "row2": "Power Slash",
+    "row3": "Attack",
+    "row4": "Cavalry Charge",
+    "row5": "Crit Dmg",
+    "row6": "Dark Shield",
+    "row7": "Rage Blitz"
+  },
+  "images": {
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Bravery.png",
+    "st0": "icons/mounts/equipment/Horseshoe/Steel Trooper.png",
+    "st1": "icons/mounts/equipment/Saddle/Corrupted Curse.png",
+    "st2": "icons/mounts/equipment/Rein/Corrupted Curse.png",
+    "rn0": "icons/skills/Dark Knight.png"
+  },
+  "bp": {
+    "layout": "a",
+    "clean": true,
+    "tagline": "Steady field DPS that keeps the formation.",
+    "oneLine": "The consistent DK fielder. Hyper Blitz procs on normal attacks and ignores DEF, Piercing Thrust shrinks damage taken, and it won't one-shot mobs out of the tank's circle like a Dragon DK can.",
+    "ratings": {
+      "boss": 2,
+      "field": 4,
+      "cost": 4
+    },
+    "reasons": [
+      "Hyper Blitz: 25% on normal attack, ignores DEF, AoE 100% x5.",
+      "Piercing Thrust: AoE 2100%, -10% dmg taken per enemy hit (3 stacks).",
+      "Equitation: -20% dmg taken while mounted.",
+      "Steadier KPM than Dragon Breath, which can break circle formation."
+    ],
+    "pathNotes": [
+      "Base",
+      "Equitation: -20% dmg taken",
+      "Piercing Thrust: AoE + damage reduction",
+      "Hyper Blitz procs"
+    ],
+    "withTxt": "A tank + a buff DPS. Pick Deathbringer instead if your team needs the crit-dmg curse.",
+    "notWith": "Same field as a Cyclone. Not worth it before Abyss.",
+    "stages": {
+      "chaos": "Skip. Cyclone is the budget fielder.",
+      "abyss": "Start here: Glacial Spear + Bloodfist.",
+      "ax21": "Add the 2nd unique, push Demon + crit dmg lines."
+    },
+    "hellfire": "Keep (best first): skill dmg > cooldown > Justice dmg bonus x2 > ATK/DEF/HP all > Evasion Lv1 > Demon > crit dmg. Only temper 4/4 pieces you'll keep.",
+    "statNote": "Abyss best rolls, world boss weapon not counted (7 pieces). Atk Spd needs 2 lines on MoS/Strong. Crit Dmg can go higher: Abyss options on necklace + ring (+45 each) and an Abyss weapon (+90).",
+    "version": "v1 · Dec 2026",
+    "footNote": "Sources: Pluto's Equit-PT-Blitz path, TheGoddess Doom-Dragon-Overlord card (early 2026).",
+    "sprites": {
+      "m": null,
+      "f": null
+    },
+    "chips": "Demon field, Steady KPM, Stage: Abyss → Ax21",
+    "patchNote": "Post 2-unique update",
+    "treeNote": "Last node: Rage Blitz (passive +70% to Hyper Blitz procs).",
+    "plan": {
+      "src": "guild notes + Pluto's path",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "item": "Glacial Spear",
+          "lines": [
+            "!Frozen Heart 15-25%",
+            "Ignore DEF 35-55%",
+            "Monster dmg 25-40%",
+            "ATK 14-26%",
+            "Crit Dmg 25-40%"
+          ],
+          "temper": "Round Slash skill",
+          "note": "Frozen Heart: 10s of Round Slash 2nd hit +150%, Piercing Thrust +300% and -10% dmg taken.",
+          "hellfire": "Skill dmg"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit",
+            "HP*"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Skill cooldown"
+        },
+        {
+          "slot": "Necklace",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit",
+            "Crit Dmg*"
+          ],
+          "temper": "Crit",
+          "hellfire": "Justice dmg bonus x2"
+        },
+        {
+          "slot": "Armor",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "ATK SPD",
+            "ATK*"
+          ],
+          "temper": "Racial",
+          "hellfire": "ATK/DEF/HP all"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Bloodfist",
+          "lines": [
+            "!Bloody Berserk",
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Lifesteal"
+          ],
+          "temper": "Lifesteal",
+          "hellfire": "Evasion Lv1 proc"
+        },
+        {
+          "slot": "Boots",
+          "item": "Greaves of Wind",
+          "lines": [
+            "!Amplify 8+",
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Evasion"
+          ],
+          "temper": "Evasion",
+          "hellfire": "Demon dmg"
+        },
+        {
+          "slot": "Belt",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK SPD",
+            "Lifesteal",
+            "HP*"
+          ],
+          "temper": "ATK SPD",
+          "hellfire": "Crit dmg"
+        },
+        {
+          "slot": "Ring",
+          "item": "Abyssal",
+          "lines": [
+            "Racial",
+            "Crit Dmg",
+            "ATK",
+            "Crit",
+            "Crit Dmg*"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Demon dmg"
+        }
+      ],
+      "targets": [
+        [
+          "Crit",
+          "50%"
+        ],
+        [
+          "ATK SPD",
+          "0.25"
+        ],
+        [
+          "Evasion",
+          "40%"
+        ]
+      ],
+      "mistakes": [
+        "Wearing the Crown: it only pays off with Dragon Breath.",
+        "Same field as a Cyclone.",
+        "Rolling move speed lines. Greaves amplify 8+ is enough."
+      ],
+      "rune": "Round Slash: push the level",
+      "virtue": "6 Justice + 2 Devotion: the staple PvE set for fielding",
+      "swaps": [
+        "No Glacial Spear yet: Venom Pike (World Boss · Hydra, opens after Field Boss Boosted x1)",
+        "No Truthful Bloodfist: regular Bloodfist (Cx1+) works from Lv2",
+        "No Truthful Greaves: regular Greaves of Wind (Cx1+), amplify 8+ (ATK cap 30% instead of 40%)"
+      ],
+      "hellfireList": [
+        "Skill dmg",
+        "Skill cooldown",
+        "Justice dmg bonus x2",
+        "ATK/DEF/HP all",
+        "Evasion Lv1 proc",
+        "Demon dmg",
+        "Crit dmg"
+      ]
+    }
+  }
+}

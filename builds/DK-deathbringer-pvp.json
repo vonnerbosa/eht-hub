@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "title": "Dragon Deathbringer",
+  "sub": "",
+  "colors": "red,purple,purple",
+  "type": "PVP",
+  "bname": "",
+  "char": "Man of Steel",
+  "credit": "",
+  "cls": "Deathbringer",
+  "desc": "",
+  "virtueCounts": {
+    "Honor": 6,
+    "Devotion": 2
+  },
+  "dual": false,
+  "dark": "84",
+  "mounts": [
+    "",
+    "",
+    ""
+  ],
+  "mountOptShown": false,
+  "steels": [
+    "",
+    "",
+    ""
+  ],
+  "mountEquipVersions": [
+    "Steel Trooper",
+    "Corrupted Curse",
+    "Corrupted Curse"
+  ],
+  "mountSkillTrait": [
+    "Fierce Attack",
+    "Bravery",
+    ""
+  ],
+  "compRace": "Dragon",
+  "fairyRace": "Dragon",
+  "fairyBuff": "HP Buff",
+  "statCaps": [
+    {
+      "n": "Atk Spd",
+      "v": "0.25",
+      "lines": 2
+    },
+    {
+      "n": "Crit Chance",
+      "v": "50%",
+      "lines": 3
+    },
+    {
+      "n": "Evasion",
+      "v": "40%",
+      "lines": 3
+    }
+  ],
+  "statPriority": [
+    {
+      "n": "Racial Dmg (Primate)",
+      "v": "",
+      "lines": 8
+    },
+    {
+      "n": "Crit Dmg",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Atk %",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Lifesteal",
+      "v": "",
+      "lines": 1
+    }
+  ],
+  "subs": [
+    {
+      "n": "Dark Knight",
+      "img": "icons/skills/Dark Knight.png"
+    },
+    {
+      "n": "ShadowLancer",
+      "img": "icons/skills/ShadowLancer.png"
+    },
+    {
+      "n": "DragonKnight",
+      "img": "icons/skills/DragonKnight.png"
+    }
+  ],
+  "sets": [
+    {
+      "lbl": "PvP set",
+      "better": false,
+      "tag": "BEST",
+      "slots": [
+        {
+          "n": "Supreme Abyssal Spear",
+          "s": "Weapon",
+          "t": "Abyss",
+          "cat": "boss",
+          "folder": "abyss",
+          "img": "icons/items/boss/abyss/Supreme Abyssal Spear.png",
+          "why": "Roll the chance to become Demon Lord line: Abyssal gets the strongest version, and every top ranker has it. Temper Dragon Breath skill level",
+          "tag": "BEST"
+        },
+        {
+          "n": "Dragon Lord's Crown",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Dragon Lord's Crown.png",
+          "why": "Ancient Breath: Dragon Breath +50% dmg and faster hits at Lv3 (rolls Lv1-3)",
+          "tag": "MUST"
+        },
+        {
+          "n": "Truthful Greaves of Wind",
+          "s": "",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Truthful Greaves of Wind.png",
+          "why": "Amplify 8+. Alt: Truthful Bloodfist (any level), but add extra lifesteal lines: town buffs don't apply in PvP",
+          "tag": ""
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "Sixth Sense": 5
+    }
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {
+    "row2": "Power Slash",
+    "row3": "Attack",
+    "row4": "Shadow Armor",
+    "row5": "Crit Dmg",
+    "row6": "Hyper Flame",
+    "row7": "Curse Drinker"
+  },
+  "images": {
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Bravery.png",
+    "st0": "icons/mounts/equipment/Horseshoe/Steel Trooper.png",
+    "st1": "icons/mounts/equipment/Saddle/Corrupted Curse.png",
+    "st2": "icons/mounts/equipment/Rein/Corrupted Curse.png",
+    "rn0": "icons/skills/DragonKnight.png"
+  },
+  "bp": {
+    "layout": "a",
+    "clean": true,
+    "tagline": "What the top colosseum DKs run.",
+    "oneLine": "Every top-5 colosseum DK runs this. Shadow Strike drops in on the backline, Dragon Breath melts the pack while status immune, and Mistilteinn amps crit damage.",
+    "ratings": {
+      "cost": 5
+    },
+    "reasons": [
+      "Shadow Strike: ignores evasion, stun, teleports to the furthest enemy.",
+      "Dragon Breath: AoE ticks, status immune while it runs. The Crown powers it.",
+      "Mistilteinn: +15% crit dmg taken in the cursed area.",
+      "Lines go to Primate + crit dmg; evasion is skipped."
+    ],
+    "pathNotes": [
+      "Base",
+      "Shadow Strike: backline teleport",
+      "Dragon Breath AoE, status immune",
+      "Team crit-dmg curse"
+    ],
+    "withTxt": "",
+    "notWith": "",
+    "stages": {
+      "chaos": "Not worth building yet.",
+      "abyss": "Truthful Greaves of Wind (Ax1+) and the Abyss armor pieces.",
+      "ax21": "Abyssal Spear with the Demon Lord line + Dragon Lord's Crown. Temper Dragon Breath Lv6-8."
+    },
+    "hellfire": "Keep (best first): skill dmg > cooldown > ATK/DEF/HP all > Evasion Lv1 > normal atk dmg > Primate > crit dmg. Only temper 4/4 pieces you'll keep.",
+    "statNote": "Abyss best rolls, all 8 pieces. Hunters count as Primate. Crit Dmg goes higher with Abyss options (weapon +90, necklace and ring +45).",
+    "version": "v1 · Dec 2026",
+    "footNote": "Sources: guild PvP build + colosseum top 5 (Dec 13, 2026).",
+    "sprites": {
+      "m": null,
+      "f": null
+    },
+    "chips": "Arena / BoV, Backline dive",
+    "patchNote": "Post 2-unique update",
+    "treeNote": "Paragon tree all left (guild PvP build). Alt 2nd skill: Equitation (the #1 ranker's pick, with Man of Steel).",
+    "plan": {
+      "src": "#1 colosseum DK (Dec 13, 2026)",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "item": "Supreme Abyssal Spear",
+          "lines": [
+            "Demon Lord",
+            "Primate",
+            "ATK",
+            "Evasion",
+            "Crit Dmg*"
+          ],
+          "temper": "Dragon Breath skill + ATK",
+          "hellfire": "Skill dmg"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Dragon Lord's Crown",
+          "lines": [
+            "!Ancient Breath Lv3",
+            "Primate",
+            "Crit Dmg",
+            "Crit",
+            "Evasion"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Skill cooldown"
+        },
+        {
+          "slot": "Necklace",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Crit",
+            "Crit Dmg*"
+          ],
+          "temper": "Additional dmg",
+          "hellfire": "ATK/DEF/HP all"
+        },
+        {
+          "slot": "Armor",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "ATK SPD",
+            "ATK*"
+          ],
+          "temper": "Primate dmg",
+          "hellfire": "Evasion Lv1 proc"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Evasion"
+          ],
+          "temper": "Crit",
+          "hellfire": "Normal attack dmg"
+        },
+        {
+          "slot": "Boots",
+          "item": "Truthful Greaves of Wind",
+          "lines": [
+            "!Amplify 8+",
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Crit"
+          ],
+          "temper": "Evasion",
+          "hellfire": "Primate dmg"
+        },
+        {
+          "slot": "Belt",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "ATK SPD",
+            "HP*"
+          ],
+          "temper": "ATK SPD",
+          "hellfire": "Crit dmg"
+        },
+        {
+          "slot": "Ring",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Lifesteal",
+            "Crit Dmg*"
+          ],
+          "temper": "HP",
+          "hellfire": "Primate dmg"
+        }
+      ],
+      "targets": [
+        [
+          "Crit",
+          "50%"
+        ],
+        [
+          "ATK SPD",
+          "0.25"
+        ],
+        [
+          "Evasion",
+          "40%"
+        ]
+      ],
+      "mistakes": [
+        "Skipping the Crown: Ancient Breath powers Dragon Breath.",
+        "Bloodfist instead of Greaves? Add lifesteal lines: town buffs don't apply in PvP.",
+        "Rolling move speed lines. Greaves amplify 8+ is enough."
+      ],
+      "rune": "Dragon Breath Lv8 (Lv6+ is fine: top 5 colosseum DKs run 6-8)",
+      "virtue": "6 Honor + 2 Devotion: the staple PvP set",
+      "swaps": [
+        "No Abyssal Spear yet (before Ax21): Poseidon's Spear (PvP shop · 5v5)",
+        "No Crown yet: Red Diadem, or Blue Diadem for more survival (PvP shop · 5v5)",
+        "No Truthful Greaves: regular Greaves of Wind (Cx1+, ATK cap 30%), or Truthful Bloodfist + extra lifesteal lines"
+      ],
+      "hellfireList": [
+        "Skill dmg",
+        "Skill cooldown",
+        "ATK/DEF/HP all",
+        "Evasion Lv1 proc",
+        "Normal attack dmg",
+        "Primate dmg",
+        "Crit dmg"
+      ]
+    }
+  }
+}

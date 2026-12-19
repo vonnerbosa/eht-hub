@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "title": "SE PULV CYCLONE FIELDER",
+  "sub": "",
+  "colors": "red,red,red,white",
+  "type": "PVE",
+  "bname": "",
+  "char": "Man of Steel",
+  "credit": "Created by: PapaV   Special thanks: Meyu \"Beyblade Lover\", OxO Big Bois & Satursan",
+  "cls": "Sword Emperor",
+  "desc": "Field grinder that turns Abyss mobs into dust. Glacial Sword + Cyclone Ring + Tenacity Boots: Cyclone Ring extends Cyclone up to 4s, Tenacity keeps it alive in Abyss. Pair with a DL or Guardian tank. Avoid putting it on the same field as a Dark Knight.",
+  "virtueCounts": {"Justice": 6, "Devotion": 2},
+  "dual": false,
+  "dark": "84",
+  "mounts": ["", "", ""],
+  "mountOptShown": false,
+  "steels": ["", "", ""],
+  "mountEquipVersions": ["Steel Trooper", "Corrupted Curse", "Steel Trooper"],
+  "mountSkillTrait": ["Fierce Attack", "Bloodthirst", ""],
+  "compRace": "Dragon",
+  "fairyRace": "Dragon",
+  "fairyBuff": "HP Buff",
+  "statCaps": [
+    {"n": "Atk Spd", "v": "0.25", "lines": 3},
+    {"n": "Crit Chance", "v": "50%", "lines": 3},
+    {"n": "Evasion", "v": "40%", "lines": 2}
+  ],
+  "statPriority": [
+    {"n": "Racial Dmg (Demon)", "v": ">280%", "lines": 7},
+    {"n": "Crit Dmg", "v": ">280%", "lines": 7},
+    {"n": "Lifesteal", "v": ">29%", "lines": 2},
+    {"n": "Atk %", "v": "~", "lines": 0}
+  ],
+  "subs": [
+    {"n": "Berserker", "img": "icons/skills/Berserker.png"},
+    {"n": "Warrior", "img": "icons/skills/Warrior.png"},
+    {"n": "Destroyer", "img": "icons/skills/Destroyer.png"}
+  ],
+  "sets": [
+    {"lbl": "Set 1 - Abyss Field", "better": true, "slots": [
+      {"n": "Glacial Sword", "s": "Weapon", "c": null, "t": "SSS (Boss)", "cat": "boss", "folder": "sss", "img": "icons/items/boss/sss/Glacial Sword.png"},
+      {"n": "Cyclone Ring", "s": "Ring", "c": null, "t": "Unique", "cat": "unique", "img": "icons/items/unique/Cyclone Ring.png"},
+      {"n": "Greaves of Tenacity", "s": "Boots", "c": null, "t": "Unique", "cat": "unique", "img": "icons/items/unique/Greaves of Tenacity.png"}
+    ]},
+    {"lbl": "Set 2 - Bad Cyclone Ring luck", "better": true, "slots": [
+      {"n": "Glacial Sword", "s": "Weapon", "c": null, "t": "SSS (Boss)", "cat": "boss", "folder": "sss", "img": "icons/items/boss/sss/Glacial Sword.png"},
+      {"n": "Bloodfist", "s": "Gloves", "c": null, "t": "Unique", "cat": "unique", "img": "icons/items/unique/Bloodfist.png"},
+      {"n": "Greaves of Wind", "s": "Boots", "c": null, "t": "Unique", "cat": "unique", "img": "icons/items/unique/Greaves of Wind.png"}
+    ]}
+  ],
+  "combos": [
+    {"Penetration": 5},
+    {"Stone Skin": 2, "Curse": 1, "Vital": 1, "Penetration": 4}
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {"row2": "Forbidden Sword Magic", "row3": "Attack", "row5": "Crit Dmg", "row7": "Blade of Annihilation"},
+  "images": {
+    "bg": null, "badge": null,
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Bloodthirst.png",
+    "m2": null,
+    "st0": "icons/mounts/equipment/Horseshoe/Steel Trooper.png",
+    "st1": "icons/mounts/equipment/Saddle/Corrupted Curse.png",
+    "st2": "icons/mounts/equipment/Rein/Steel Trooper.png",
+    "rn0": "icons/skills/Destroyer.png",
+    "rn1": "icons/skills/Berserker.png"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "title": "Dragon Deathbringer",
+  "sub": "",
+  "colors": "white,white",
+  "type": "PVE",
+  "char": "Man of Steel",
+  "credit": "Created by: PapaV",
+  "cls": "Deathbringer",
+  "desc": "",
+  "virtueCounts": {
+    "Justice": 6,
+    "Devotion": 2
+  },
+  "dark": "84",
+  "mounts": [
+    "",
+    "",
+    ""
+  ],
+  "steels": [
+    "",
+    "",
+    ""
+  ],
+  "mountSkillTrait": [
+    "Fierce Attack",
+    "Bloodthirst",
+    ""
+  ],
+  "statCaps": [
+    {
+      "n": "Atk Spd",
+      "v": "0.25",
+      "lines": 3
+    },
+    {
+      "n": "Crit Chance",
+      "v": "50%",
+      "lines": 3
+    },
+    {
+      "n": "Evasion",
+      "v": "40%",
+      "lines": 2
+    }
+  ],
+  "statPriority": [
+    {
+      "n": "Racial Dmg (Demon)",
+      "v": "[lines]",
+      "lines": 0
+    },
+    {
+      "n": "Crit Dmg",
+      "v": "[lines]",
+      "lines": 0
+    },
+    {
+      "n": "Lifesteal",
+      "v": ">40%",
+      "lines": 0
+    },
+    {
+      "n": "Atk %",
+      "v": "~",
+      "lines": 0
+    }
+  ],
+  "subs": [
+    {
+      "n": "Dark Knight",
+      "img": "icons/skills/Dark Knight.png"
+    },
+    {
+      "n": "Doomrider",
+      "img": "icons/skills/Doomrider.png"
+    },
+    {
+      "n": "DragonKnight",
+      "img": "icons/skills/DragonKnight.png"
+    }
+  ],
+  "sets": [
+    {
+      "lbl": "Field",
+      "better": false,
+      "tag": "BEST",
+      "slots": [
+        {
+          "n": "Venom Pike",
+          "s": "Weapon",
+          "t": "SS (Boss)",
+          "cat": "boss",
+          "folder": "ss",
+          "img": "icons/items/boss/ss/Venom Pike.png",
+          "why": "Beats any Chaos weapon"
+        },
+        {
+          "n": "Dragon Lord's Crown",
+          "s": "Hat",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Dragon Lord's Crown.png",
+          "tag": "MUST",
+          "why": "Powers Dragon Breath"
+        },
+        {
+          "n": "Bloodfist",
+          "s": "Gloves",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Bloodfist.png",
+          "why": "Best PvE unique"
+        }
+      ]
+    },
+    {
+      "lbl": "World Boss",
+      "better": false,
+      "tag": "SWAP",
+      "slots": [
+        {
+          "n": "Glacial Spear",
+          "s": "Weapon",
+          "t": "SSS (Boss)",
+          "cat": "boss",
+          "folder": "sss",
+          "img": "icons/items/boss/sss/Glacial Spear.png",
+          "why": "WB weapon (not a unique)"
+        },
+        {
+          "n": "Bloodfist",
+          "s": "Gloves",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Bloodfist.png",
+          "why": "Stays on"
+        },
+        {
+          "n": "Greaves of Wind",
+          "s": "Boots",
+          "t": "Unique",
+          "cat": "unique",
+          "img": "icons/items/unique/Greaves of Wind.png",
+          "why": "Takes the Crown's slot"
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {}
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {
+    "row2": "Power Slash",
+    "row3": "Attack",
+    "row5": "Damage Reduction",
+    "row7": "Death Ground"
+  },
+  "images": {
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Bloodthirst.png"
+  },
+  "bp": {
+    "layout": "qg",
+    "clean": true,
+    "tagline": "Bosser that also fields. Abyss and up.",
+    "oneLine": "Mistilteinn makes enemies in its area take +15% crit damage from everyone, so this DK pushes the whole team's damage up while hitting hard itself.",
+    "ratings": {
+      "boss": 4,
+      "field": 4,
+      "cost": 5
+    },
+    "reasons": [
+      "Mistilteinn: enemies in the cursed area take +15% crit dmg from everyone.",
+      "Equitation: -20% dmg taken, so it survives Abyss without a babysitter.",
+      "Dragon Breath: 2s of AoE ticks, status immune while casting.",
+      "Same build bosses and fields, so it saves a roster slot."
+    ],
+    "pathNotes": [
+      "Base",
+      "-20% dmg taken, extra Round Slash hit",
+      "Dragon Breath AoE, status immune",
+      "Team crit-dmg curse"
+    ],
+    "withTxt": "HP tank + Oppositor tank on the same field; Inquisitor HK as the second DPS.",
+    "notWith": "Cyclone on the same field. Building it in Chaos: go Deadeye first.",
+    "stages": {
+      "chaos": "Don't build yet. Run a Deadeye for bossing.",
+      "abyss": "Start here: Venom Spear + Bloodfist, cap the 3 stats.",
+      "ax21": "Get the DL Crown. That's the power spike."
+    },
+    "hellfire": "Justice x2 › crit dmg › boss dmg",
+    "statNote": "Lifesteal >40% when running Bloodfist",
+    "version": "v2 · Dec 2026",
+    "footNote": "Traits and line counts: [GUILD CHECK]",
+    "sprites": {
+      "m": null,
+      "f": null
+    }
+  }
+}

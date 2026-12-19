@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "title": "Javelin Overlord",
+  "sub": "",
+  "colors": "red,white,purple",
+  "type": "PVP",
+  "bname": "",
+  "char": "Man of Steel",
+  "credit": "",
+  "cls": "Overlord",
+  "desc": "",
+  "virtueCounts": {
+    "Honor": 6,
+    "Devotion": 2
+  },
+  "dual": false,
+  "dark": "84",
+  "mounts": [
+    "",
+    "",
+    ""
+  ],
+  "mountOptShown": false,
+  "steels": [
+    "",
+    "",
+    ""
+  ],
+  "mountEquipVersions": [
+    "Steel Trooper",
+    "Corrupted Curse",
+    "Corrupted Curse"
+  ],
+  "mountSkillTrait": [
+    "Fierce Attack",
+    "Swift Motion",
+    ""
+  ],
+  "compRace": "Dragon",
+  "fairyRace": "Dragon",
+  "fairyBuff": "HP Buff",
+  "statCaps": [
+    {
+      "n": "Atk Spd",
+      "v": "0.25",
+      "lines": 2
+    },
+    {
+      "n": "Crit Chance",
+      "v": "50%",
+      "lines": 3
+    },
+    {
+      "n": "Evasion",
+      "v": "40%",
+      "lines": 2
+    }
+  ],
+  "statPriority": [
+    {
+      "n": "Racial Dmg (Primate)",
+      "v": "",
+      "lines": 8
+    },
+    {
+      "n": "Atk %",
+      "v": "",
+      "lines": 7
+    },
+    {
+      "n": "Crit Dmg",
+      "v": "",
+      "lines": 6
+    },
+    {
+      "n": "Lifesteal",
+      "v": "",
+      "lines": 2
+    }
+  ],
+  "subs": [
+    {
+      "n": "Dark Knight",
+      "img": "icons/skills/Dark Knight.png"
+    },
+    {
+      "n": "ShadowLancer",
+      "img": "icons/skills/ShadowLancer.png"
+    },
+    {
+      "n": "EvilKnight",
+      "img": "icons/skills/EvilKnight.png"
+    }
+  ],
+  "sets": [
+    {
+      "lbl": "PvP set",
+      "better": false,
+      "tag": "BEST",
+      "slots": [
+        {
+          "n": "Supreme Abyssal Spear",
+          "s": "Weapon",
+          "t": "Abyss",
+          "cat": "boss",
+          "folder": "abyss",
+          "img": "icons/items/boss/abyss/Supreme Abyssal Spear.png",
+          "why": "Roll the chance to become Demon Lord line (every top ranker has it). Temper Shade Javelin skill level",
+          "tag": "BEST"
+        },
+        {
+          "n": "Truthful Bloodfist",
+          "s": "Gloves",
+          "t": "Unique",
+          "cat": "unique",
+          "folder": null,
+          "img": "icons/items/unique/Truthful Bloodfist.png",
+          "why": "Any level. Add extra lifesteal lines: town buffs don't apply in PvP",
+          "tag": "MUST"
+        },
+        {
+          "n": "Truthful Greaves of Wind",
+          "s": "Boots",
+          "t": "Unique",
+          "cat": "unique",
+          "folder": null,
+          "img": "icons/items/unique/Truthful Greaves of Wind.png",
+          "why": "Amplify 8+",
+          "tag": "MUST"
+        },
+        {
+          "n": "Red Diadem",
+          "s": "Hat",
+          "t": "SSS (PvP)",
+          "cat": "pvp",
+          "folder": "challenger",
+          "img": "icons/items/pvp/challenger/Red Diadem.png",
+          "why": "Damage PvP helm (no Crown needed without Dragon Breath)",
+          "tag": ""
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "Sixth Sense": 5
+    }
+  ],
+  "traitImgs": {},
+  "paragonImgs": {},
+  "paragonTreePicks": {
+    "row2": "Power Slash",
+    "row3": "Attack",
+    "row4": "Shadow Armor",
+    "row5": "Crit Dmg",
+    "row6": "Finishing Blow",
+    "row7": "Darkness Blitz"
+  },
+  "images": {
+    "m0": "icons/mounts/Fierce Attack.png",
+    "m1": "icons/mounts/Swift Motion.png",
+    "st0": "icons/mounts/equipment/Horseshoe/Steel Trooper.png",
+    "st1": "icons/mounts/equipment/Saddle/Corrupted Curse.png",
+    "st2": "icons/mounts/equipment/Rein/Corrupted Curse.png",
+    "rn0": "icons/skills/EvilKnight.png"
+  },
+  "bp": {
+    "layout": "a",
+    "clean": true,
+    "tagline": "Picks off one target at a time.",
+    "oneLine": "Two evasion-ignoring hits: Shadow Strike teleports onto the backline and stuns, then Shade Javelin hits for 3000% and panics the target. Hyper Blitz procs keep the pressure on.",
+    "ratings": {
+      "cost": 5
+    },
+    "reasons": [
+      "Shadow Strike: ignores evasion, stun, backline teleport.",
+      "Shade Javelin: single target, ignores evasion, 3000%, 4s panic.",
+      "Hyper Blitz: procs on normal attacks, ignores DEF.",
+      "Overlord shows up more in PvP than Deathbringer."
+    ],
+    "pathNotes": [
+      "Base",
+      "Shadow Strike: backline teleport",
+      "Shade Javelin: burst + panic",
+      "Hyper Blitz procs"
+    ],
+    "withTxt": "",
+    "notWith": "",
+    "stages": {
+      "chaos": "Not worth building yet.",
+      "abyss": "Truthful Bloodfist + Truthful Greaves (Ax1+). Red Diadem from the PvP shop.",
+      "ax21": "Abyssal Spear with the Demon Lord line. Temper Shade Javelin Lv6+."
+    },
+    "hellfire": "Keep (best first): skill dmg > cooldown > ATK/DEF/HP all > Evasion Lv1 > normal atk dmg > Primate > crit dmg. Only temper 4/4 pieces you'll keep.",
+    "statNote": "Line counts from a ranked Javelin DK (Dec 14, 2026). Her extra Crit Dmg comes from Abyss options: weapon +90, necklace +45, ring +45.",
+    "version": "v1 · Dec 2026",
+    "footNote": "No Overlord in the colosseum top 5. Gear, mount and rune from a ranked Shadow Strike + Shade Javelin DK (Dec 14, 2026). [GUILD CHECK] paragon tree",
+    "sprites": {
+      "m": null,
+      "f": null
+    },
+    "chips": "Arena / BoV, Single-target burst, Experimental",
+    "patchNote": "Post 2-unique update",
+    "treeNote": "[GUILD CHECK] whole tree and last node (Rage vs Darkness Blitz).",
+    "plan": {
+      "src": "ranked Javelin DK (Dec 14, 2026)",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "item": "Supreme Abyssal Spear",
+          "lines": [
+            "Demon Lord",
+            "Primate",
+            "ATK",
+            "Crit",
+            "Crit Dmg*"
+          ],
+          "temper": "Shade Javelin skill + lifesteal",
+          "hellfire": "Skill dmg"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Red Diadem",
+          "lines": [
+            "!Crit dmg taken -28%",
+            "Primate",
+            "ATK",
+            "Crit",
+            "ATK/DEF/HP"
+          ],
+          "temper": "Crit Dmg",
+          "hellfire": "Skill cooldown"
+        },
+        {
+          "slot": "Necklace",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Evasion",
+            "Crit Dmg*"
+          ],
+          "temper": "Evasion",
+          "hellfire": "ATK/DEF/HP all"
+        },
+        {
+          "slot": "Armor",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "ATK SPD",
+            "ATK*"
+          ],
+          "temper": "HP",
+          "hellfire": "Evasion Lv1 proc"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Truthful Bloodfist",
+          "lines": [
+            "!Bloody Berserk",
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Lifesteal"
+          ],
+          "temper": "ATK SPD",
+          "hellfire": "Normal attack dmg"
+        },
+        {
+          "slot": "Boots",
+          "item": "Truthful Greaves of Wind",
+          "lines": [
+            "!Amplify 8+",
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Crit"
+          ],
+          "temper": "ATK",
+          "hellfire": "Primate dmg"
+        },
+        {
+          "slot": "Belt",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK SPD",
+            "Lifesteal",
+            "HP*"
+          ],
+          "temper": "Lifesteal",
+          "hellfire": "Crit dmg"
+        },
+        {
+          "slot": "Ring",
+          "item": "Abyssal",
+          "lines": [
+            "Primate",
+            "Crit Dmg",
+            "ATK",
+            "Evasion",
+            "Crit Dmg*"
+          ],
+          "temper": "Additional dmg",
+          "hellfire": "Primate dmg"
+        }
+      ],
+      "targets": [
+        [
+          "Crit",
+          "50%"
+        ],
+        [
+          "ATK SPD",
+          "0.25"
+        ],
+        [
+          "Evasion",
+          "40%"
+        ]
+      ],
+      "mistakes": [
+        "Wearing the Crown: it only pays off with Dragon Breath.",
+        "Bloodfist without extra lifesteal lines: town buffs don't apply in PvP.",
+        "Tempering Dragon Breath. This build tempers Shade Javelin."
+      ],
+      "rune": "Shade Javelin Lv6+ (Onyxia runs Lv6)",
+      "virtue": "6 Honor + 2 Devotion: the staple PvP set",
+      "swaps": [
+        "No Abyssal Spear yet (before Ax21): Poseidon's Spear (PvP shop · 5v5)",
+        "No Truthful Bloodfist: regular Bloodfist (Cx1+) Lv2+, still add the extra lifesteal lines",
+        "No Truthful Greaves: regular Greaves of Wind (Cx1+), amplify 8+ (ATK cap 30% instead of 40%)"
+      ],
+      "hellfireList": [
+        "Skill dmg",
+        "Skill cooldown",
+        "ATK/DEF/HP all",
+        "Evasion Lv1 proc",
+        "Normal attack dmg",
+        "Primate dmg",
+        "Crit dmg"
+      ]
+    }
+  }
+}

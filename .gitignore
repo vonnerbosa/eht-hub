@@ -5,3 +5,8 @@
 # excluded from the public repo since one of these is a competitor's card
 # kept only as a private style reference, not meant for redistribution)
 references/
+
+# Claude test bundles (safe to delete)
+_tmp/
+
+exports/

@@ -1,0 +1,132 @@
+/* ── CLASSIC CARD, REDESIGNED (Dec 2026) ──
+   Studio only (mobile.html keeps the original gothic card from card.css).
+   Same layout and same click-to-edit slots as before; new look matching
+   Quick Guide / Field Manual: dark violet-black panels, Cinzel headings,
+   Inter body text, gold accents, no runes / ornate corners. */
+
+#card{
+  --c-bg:#100e14; --c-panel:#17141c; --c-panel2:#1d1924; --c-slot:#0f0d13;
+  --c-line:#2a2531; --c-line2:#3a3343; --c-text:#ece6da; --c-sub:#a89f8c; --c-faint:#7a7284;
+  --c-gold:#d4a030; --c-violet:#cbb6ff; --c-pick:#9b7ae0;
+  font-family:Inter,'Segoe UI',sans-serif;
+  background:var(--c-bg);
+  color:var(--c-text);
+  border-radius:0;
+}
+#card .frame,#card .cn,#card .rs{display:none;}
+#cov{background:linear-gradient(180deg,rgba(16,14,20,.86) 0%,rgba(16,14,20,.94) 100%);}
+#ci{min-height:880px;padding:28px 30px 18px;gap:16px;}
+
+/* ── Title ── */
+#ctb{padding:0 0 2px;text-align:left;border-bottom:none;background:none;}
+.cmt{font-family:Cinzel,serif;font-weight:800;font-size:40px;letter-spacing:0;text-shadow:none;line-height:1.1;}
+#card .t-pve{color:#7fcf83;} #card .t-pvp{color:#f08a8a;} #card .t-dungeon{color:#8fb8ff;}
+#card .t-field{color:var(--c-violet);} #card .t-ds,#card .t-gold{color:var(--c-gold);} #card .t-white{color:var(--c-text);}
+
+/* ── Body grid ── */
+#cb{grid-template-columns:360px 1fr;gap:14px;}
+#cl{border-right:none;padding:0;gap:12px;background:none;}
+#cl > div{background:var(--c-panel);border-radius:10px;padding:12px 14px;}
+#cl > div.cmg{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;}
+#cr{padding:0;grid-template-columns:210px 1fr;gap:14px;}
+
+/* Crest: only shown when there is one (and hidden by Clean mode) */
+#cl > #c-crest{width:100%;height:auto;aspect-ratio:16/10;padding:8px;margin:0;border:none;box-shadow:none;background:var(--c-panel);}
+#c-crest img{object-fit:contain;border-radius:6px;}
+#c-crest:not(:has(img[src])){display:none;}
+
+/* Section headings */
+#card .pt,#card .ch,#card .eh,#card .sh{
+  font-family:Cinzel,serif;font-size:16px;font-weight:700;color:var(--c-gold);
+  letter-spacing:0;text-shadow:none;border-bottom:none;padding-bottom:0;margin-bottom:10px;text-align:left;
+}
+#card .rh,#card .vh{font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c-sub);border-bottom:none;padding-bottom:0;margin-bottom:8px;}
+
+/* Icon slots (shared look) */
+#card .si,#card .ms,#card .ss,#card .cfic,#card .tsl,#card .cib,#card .sk,#card .eic,#card .rsl,#card .vic{
+  border:1px solid var(--c-line2);background:var(--c-slot);border-radius:7px;box-shadow:none;
+}
+
+/* Subclasses */
+.sr{gap:8px;justify-content:space-between;}
+.si{width:72px;height:72px;}
+.sn2{font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:var(--c-text);max-width:84px;margin-top:5px;}
+.pl{font-family:Inter,sans-serif;font-size:18px;color:var(--c-faint);margin-top:-18px;}
+
+/* Characteristic + mount */
+.cv{font-family:Inter,sans-serif;font-size:15px;font-weight:700;font-style:normal;color:var(--c-violet);}
+.cvd{font-family:Inter,sans-serif;font-size:12px;font-style:normal;color:var(--c-sub);margin-top:4px;line-height:1.4;}
+.mts{gap:6px;justify-content:flex-start;}
+.ms{width:48px;height:48px;}
+.ml,.sl{font-family:Inter,sans-serif;font-size:10.5px;color:var(--c-sub);margin-top:3px;}
+.slv{font-family:Inter,sans-serif;font-size:10px;font-weight:700;color:var(--c-gold);letter-spacing:0;}
+.ds{font-family:Inter,sans-serif;font-size:15px;color:var(--c-faint);margin-top:12px;}
+.str{justify-content:flex-start;gap:6px;margin-top:8px;}
+.ss{width:42px;height:42px;}
+
+/* Companion & fairy */
+.cfg{gap:8px;}
+.cfic{width:36px;height:36px;}
+.cfn{font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:var(--c-text);min-width:76px;}
+.cffix{font-family:Inter,sans-serif;font-size:12.5px;font-style:normal;color:var(--c-violet);}
+#card select.cfsel{font-family:Inter,sans-serif;font-size:12.5px;color:var(--c-text);background:var(--c-slot);border:1px solid var(--c-line2);border-radius:6px;padding:4px 6px;}
+
+/* Traits */
+.tr2{gap:6px;justify-content:flex-start;}
+.tsl{width:56px;height:64px;}
+.tll{font-family:Inter,sans-serif;font-size:10.5px;font-weight:600;color:var(--c-gold);padding-bottom:3px;}
+.or{font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--c-faint);margin:8px 0;text-align:left;}
+
+/* ── Paragon column ── */
+#ccc{border-right:none;padding:14px 12px;background:var(--c-panel);border-radius:10px;gap:8px;}
+#card .ch{text-align:center;}
+.cn2{font-family:Inter,sans-serif;font-size:15px;font-weight:700;font-style:normal;color:var(--c-violet);}
+.cib{width:88px;height:88px;}
+.cib img{object-fit:contain;}
+.pn{font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c-gold);}
+.skc{gap:16px;margin-top:6px;}
+.sk{width:46px;height:46px;}
+.sk.picked{border-color:var(--c-pick);box-shadow:0 0 0 1px var(--c-pick),0 0 10px rgba(155,122,224,.45);}
+.sk.excluded{opacity:.35;filter:grayscale(.7);}
+
+/* ── Equipment column ── */
+#cec{padding-left:0;gap:12px;}
+#cec > .eh{display:none;} /* each set panel carries its own heading */
+.eset{background:var(--c-panel);border:none;border-radius:10px;overflow:hidden;}
+.esh{background:none;border-bottom:none;padding:12px 14px 0;}
+.esl{font-family:Cinzel,serif;font-size:16px;font-weight:700;color:var(--c-gold);letter-spacing:0;}
+.esb{font-family:Inter,sans-serif;font-size:11px;font-weight:700;color:#7fcf83;border:1px solid rgba(127,207,131,.45);border-radius:99px;padding:2px 9px;}
+.ei{justify-content:flex-start;gap:10px;padding:12px 14px 14px;}
+.eic{width:64px;height:64px;}
+.ein{font-family:Inter,sans-serif;font-size:11.5px;font-weight:600;color:var(--c-text);max-width:84px;margin-top:4px;}
+.esp{font-family:Inter,sans-serif;font-size:15px;color:var(--c-faint);margin-top:-18px;}
+.eic-x{font-size:10px;color:var(--c-faint);}
+.es-empty{font-family:Inter,sans-serif;font-size:12px;font-style:normal;color:var(--c-sub);text-align:left;padding:0 14px 12px;}
+
+/* Runes + virtue */
+.rv{gap:12px;}
+.rp,.vp{background:var(--c-panel);border:none;border-radius:10px;padding:12px 14px;}
+.rsr{justify-content:flex-start;gap:8px;}
+.rsl{width:48px;height:48px;}
+.rl{font-family:Inter,sans-serif;font-size:10.5px;color:var(--c-sub);margin-top:3px;}
+.vgrid{column-gap:20px;row-gap:8px;}
+.vic{width:24px;height:24px;border-radius:5px;}
+.vtxt{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--c-text);border-bottom:none;}
+
+/* Stats */
+.sp2{background:var(--c-panel);border:none;border-radius:10px;padding:12px 14px;}
+.sg{column-gap:24px;row-gap:6px;}
+.sl2{font-family:Inter,sans-serif;font-size:14px;gap:6px;border-bottom:1px solid var(--c-line);padding-bottom:5px;font-variant-numeric:tabular-nums;}
+.sn3{color:var(--c-faint);min-width:18px;font-size:12px;}
+.sk2{color:var(--c-text);min-width:0;flex:1;}
+.sc3{display:none;}
+.sv{color:var(--c-text);font-weight:700;}
+.sln{font-family:Inter,sans-serif;font-style:normal;font-size:11.5px;color:var(--c-faint);}
+.sf{font-family:Inter,sans-serif;font-style:normal;font-size:11.5px;color:var(--c-faint);margin-top:8px;}
+.descbody{font-family:Inter,sans-serif;font-size:13.5px;color:var(--c-text);line-height:1.55;}
+
+/* Footer */
+#cf{padding:12px 0 0;background:none;border-top:1px solid var(--c-line);margin-top:auto;}
+.fc{font-family:Inter,sans-serif;font-style:normal;font-size:12px;color:var(--c-faint);}
+#badge{bottom:12px;right:30px;width:52px;height:52px;}
+#c-sets{display:flex;flex-direction:column;gap:12px;}

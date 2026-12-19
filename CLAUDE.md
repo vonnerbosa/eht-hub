@@ -7,10 +7,12 @@ The flagship feature is a **drag-and-drop / click-to-upload Build Card Creator**
 
 ## Files
 - `studio.html` — the Build Card Creator (single-file HTML app, no backend). Main file.
+- `blueprint.js` + `blueprint.css` — studio-only add-on (mobile.html does not load them). Adds the **layout switcher** (Classic / Quick Guide / Field Manual), the BLUEPRINT control panel, per-set and per-item tags + "why" lines, Clean mode, and the zoom/export/save hooks for the new layouts. It wraps card-app.js functions (`renderEqCtrl`, `renderSets`, `zFit`, `getBuildState`, `applyBuildState`) rather than editing them, so card-app.js stays shared with mobile.
 - `/icons/` — game icon assets organized by category. Auto-loading folders (drop a correctly-named file in and it shows up in the studio automatically, no code changes needed — falls back to placeholder emoji if missing, and manual per-card upload always overrides the auto-loaded default without being wiped by re-picking/reloading/Save-Load):
   - `Paragon Badge (subclass)/{Base Class}/{Paragon Name}.png` — single badge icon, used for the 4th-class icon slot. 10/10 done.
   - `classes/{Base Class} Subclasses/{Paragon Name}/M.png` + `F.png` — the two big male/female sprite portraits, top-left of the card. All 10 done (backgrounds made transparent + auto-cropped to content — see `classes_originals_backup/` for pre-edit originals).
   - `classes/{Base Class} Subclasses/{Paragon Name}/crest.png` — optional compact (~1:1) combined image (both characters flanking the OXO crown/logo) that replaces BOTH the M/F sprite boxes AND the OXO footer badge when present for that Paragon, sitting in the same upper-left spot the sprite boxes normally occupy (falls back to the separate M/F sprites + OXO badge if no crest.png exists). Only Holy Knight has one so far — Vonner plans to eventually provide one per Paragon. (An earlier full-width "banner above the title" version of this idea was tried and reverted — don't resurrect that layout without being asked.)
+  - `sprites/{Paragon Name}/M.png` + `F.png` — clean hunter sprites for the blueprint layouts (blueprint.js `bpSpriteSrcs`): white background removed, cropped, small DK sources upscaled 2x nearest-neighbour. Made from `classes_originals_backup/` (left untouched). NOTE: in the originals the High Priest and Holy Knight folders are swapped (gold-shield pair = Holy Knight); `sprites/` has them the right way round. Studio toolbar "Sprites" toggle (bp.spritesOn, saved in the build JSON) shows/hides them; a manual M/F upload overrides the auto pick.
   - `skills/{Name}.png` — icons for the Subclasses row (base/2nd/3rd class), one file per name in `CLASS_TREE` (35 total: 5 base + 15 second + 15 third). All 35 done.
   - `traits/{Trait Name}.png` — one per trait in the 10-trait list (Quicken, Double Attack, Curse, Stone Skin, Penetration, Vital, Sixth Sense, Finding, Rich, Wisdom). All 10 done.
   - `mounts/`, `runes/` — currently manual-upload only, no fixed name list/picker built yet.
@@ -244,3 +246,28 @@ Dungeon Slave Solo Holy Knight 376F, PVE/PVP HighPriest Tank, PVE Oppo DL Tank, 
 - Save/load builds as JSON presets.
 - Community hub page (meta tier list, codes tracker, patch notes).
 - Batch export / template duplication.
+
+
+## Blueprint layouts (added Dec 2026)
+PapaV is remaking all the guild ;bp blueprint cards (they predate the 2-unique update). The Studio now has three layouts that all render the SAME build JSON:
+- **Classic** — the v3 card above (1100 wide). Mounts, runes and virtue are still picked on this card.
+- **Quick Guide (B)** — 1080 x 1350 portrait, beginner-friendly: header + star ratings, "In one line", numbered sections (Class path, Gear ranked, Stat priority, Setup, Paragon picks), team fit, footer with version stamp.
+- **Field Manual (C)** — 1600 x 940 wide: "Why this build" numbered reasons, full clickable paragon tree, gear sets, stat lines + Hellfire, Chaos/Abyss/Ax21 progression strip.
+Layout picks come from a Dec 13 design review (canvas: https://claude.ai/artifact/H4XVzzSY9ogeZaUVemmHWu); PapaV liked B and C best.
+
+Blueprint-only fields live in `bp` inside the saved JSON (`bp.layout`, `bp.clean`, `tagline`, `oneLine`, `ratings`, `reasons`, `pathNotes`, `withTxt`, `notWith`, `stages`, `hellfire`, `statNote`, `version`, `footNote`, `sprites`). Sets carry `tag` (BEST/SWAP/BUDGET/ALT) and each item carries `tag` (MUST/BEST/BUDGET/SWAP) + `why`. Old JSONs without these load fine.
+
+Patterns borrowed on purpose: KQM-style gear labels (Best/Swap/Budget), Icy Veins-style one-line "why" per item, version stamp in the header.
+
+## No-epal / no-branding rule (IMPORTANT for blueprints)
+Blueprints made for game-wide use (e.g. the OXO boss request for DK Overlord + Deathbringer, ;bppde format) must carry **no guild branding and no "epal" tags** on the card: no OXO logo/badge, no crest.png (every DK crest contains the OXO logo), no credit footer. Credits go in the Discord post text instead. Turn on **CLEAN** in the top bar for these: it hides the badge, crest and credit line on every layout. Never add guild branding to Quick Guide / Field Manual by default.
+
+## Studio look (Dec 13, 2026 redesign)
+- `studio-ui.css` restyles the editor (top bar, panel, preview, pickers) in Inter + violet-black panels; sections fold by clicking their header.
+- `classic-modern.css` is a full redesign of the Classic card for the Studio, matching Quick Guide / Field Manual (Cinzel headings, Inter text, rounded panels, no runes/ornate corners, no ~tildes~). The empty crest box hides itself. The old gothic card styles in card.css are still used by mobile.html.
+
+## Layouts are now A / B / C (Dec 13, 2026, later)
+- The switcher is **Classic+ (A, 1100x940)**, Quick Guide (B), Field Manual (C), exactly the three options from the design canvas. Classic+ is rendered by `renderA()` in blueprint.js.
+- The old v3 card (#card) is kept in the page but always hidden: it is the data engine for mounts, runes, virtue and the paragon tree. Don't delete it (mobile.html uses the same code). `classic-modern.css` is no longer linked.
+- Everything is edited from the left panel now: paragon tree picks (under Class Progression), a MOUNT, RUNES & VIRTUE section, and + ADD ITEM in Equipment Sets. Pickers open next to the button that opened them. Panel order: Basics, Class, Mount/Runes/Virtue, Traits, Equipment, Stats, Card Text.
+- Test script approach that worked: Playwright + headless Chrome clicking through a blank build (43 checks: pickers in view, focus kept while typing, save/load round trip, export per layout).

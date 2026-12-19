@@ -1,0 +1,185 @@
+/* ── STUDIO UI SKIN ──
+   Restyles the editor around the card (top bar, control panel, preview bar, pickers)
+   to match the Quick Guide / Field Manual look. Studio only; loaded after card.css.
+   The cards themselves are untouched: Classic keeps its gothic fonts, and the card
+   still reads the original :root colour variables. UI colours are re-scoped per area. */
+
+:root{
+  --ui-bg:#0b0a0e;
+  --ui-panel:#141218;
+  --ui-panel2:#1a1720;
+  --ui-field:#0f0d13;
+  --ui-line:#2a2531;
+  --ui-line2:#3a3343;
+  --ui-text:#ece6da;
+  --ui-sub:#a59cb0;
+  --ui-faint:#6f6779;
+  --ui-gold:#d4a030;
+  --ui-gold2:#e9b949;
+  --ui-red:#e07a7a;
+  --ui-r:8px;
+}
+
+body{
+  font-family:Inter,'Segoe UI',system-ui,sans-serif;
+  background:var(--ui-bg);
+  grid-template-columns:400px 1fr;
+  grid-template-rows:56px 1fr;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Re-scope the old variables inside the editor chrome only */
+#tb,#ctrl,.zb,#bp-pv-hint,.mtpicker,.itpicker{
+  --muted:var(--ui-sub);
+  --text:var(--ui-text);
+  --border:var(--ui-line2);
+  --border2:var(--ui-line);
+  --gold:var(--ui-gold);
+  --gold2:var(--ui-gold2);
+  --red:var(--ui-red);
+  --panel2:var(--ui-panel2);
+}
+
+/* ── TOP BAR ── */
+#tb{background:#100e14;border-bottom:1px solid var(--ui-line);padding:0 18px;gap:14px;}
+.logo{font-family:Cinzel,serif;font-size:16px;font-weight:700;color:var(--ui-text);text-shadow:none;letter-spacing:.3px;display:flex;align-items:center;gap:8px;margin-right:10px;}
+.logo-mark{font-family:Inter,sans-serif;font-size:11px;font-weight:800;letter-spacing:.08em;color:#100e14;background:var(--ui-gold);border-radius:5px;padding:3px 6px;}
+.tb-space{flex:1;}
+.btn{font-family:Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:0;padding:8px 14px;border-radius:var(--ui-r);border:1px solid;transition:background .15s,border-color .15s,color .15s;}
+.btn-g{background:var(--ui-gold);border-color:var(--ui-gold);color:#141014;}
+.btn-g:hover{background:var(--ui-gold2);border-color:var(--ui-gold2);}
+.btn-s{background:transparent;border-color:var(--ui-line2);color:var(--ui-text);}
+.btn-s:hover{border-color:var(--ui-sub);color:#fff;background:#1a1720;}
+.btn:disabled{opacity:.6;cursor:wait;}
+#ok{font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:#7fcf83;}
+
+/* Segmented layout switcher */
+#bp-switch.seg{display:flex;gap:2px;background:var(--ui-field);border:1px solid var(--ui-line);border-radius:10px;padding:3px;}
+#bp-switch .lbtn{font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0;color:var(--ui-sub);background:transparent;border:none;border-radius:7px;padding:6px 14px;cursor:pointer;}
+#bp-switch .lbtn:hover{color:var(--ui-text);background:#1c1922;}
+#bp-switch .lbtn.on{background:#2a2238;color:#fff;box-shadow:inset 0 0 0 1px #4a3d63;}
+
+/* Toggle switch */
+#bp-clean-wrap,#bp-spr-wrap{display:flex;align-items:center;gap:8px;cursor:pointer;}
+.tl{font-family:Inter,sans-serif;font-size:12.5px;font-weight:500;color:var(--ui-sub);letter-spacing:0;}
+.tog{width:34px;height:20px;border-radius:99px;background:#26222d;border:1px solid var(--ui-line2);}
+.tog::after{top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#8a8196;}
+.tog.on{background:var(--ui-gold);border-color:var(--ui-gold);}
+.tog.on::after{left:16px;background:#141014;}
+
+/* ── CONTROL PANEL ── */
+#ctrl{background:#100e14;border-right:1px solid var(--ui-line);padding:16px 16px 40px;gap:12px;}
+#ctrl::-webkit-scrollbar{width:8px;}
+#ctrl::-webkit-scrollbar-thumb{background:#2a2531;border-radius:8px;border:2px solid #100e14;}
+.cs{background:var(--ui-panel);border:1px solid var(--ui-line);border-radius:12px;overflow:visible;}
+.cs-h{font-family:Inter,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ui-gold);background:transparent;border-bottom:1px solid var(--ui-line);padding:12px 14px;cursor:pointer;user-select:none;justify-content:space-between;}
+.cs-h::before{content:none;}
+.cs-h::after{content:'';width:7px;height:7px;border-right:2px solid var(--ui-faint);border-bottom:2px solid var(--ui-faint);transform:rotate(45deg);margin-top:-4px;transition:transform .15s;flex-shrink:0;}
+.cs.collapsed .cs-h{border-bottom-color:transparent;}
+.cs.collapsed .cs-h::after{transform:rotate(-45deg);margin-top:0;}
+.cs.collapsed .cs-b{display:none;}
+.cs-b{padding:14px;gap:12px;}
+
+#ctrl lbl{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ui-sub);margin-bottom:6px;}
+
+#ctrl input[type=text],#ctrl input[type=number],#ctrl input:not([type]),#ctrl textarea,#ctrl select{
+  font-family:Inter,sans-serif;font-size:14px;color:var(--ui-text);
+  background:var(--ui-field);border:1px solid var(--ui-line2);border-radius:7px;
+  padding:8px 10px;width:100%;outline:none;
+  font-variant-numeric:lining-nums;
+}
+#ctrl input::placeholder,#ctrl textarea::placeholder{color:var(--ui-faint);}
+#ctrl input:focus,#ctrl textarea:focus,#ctrl select:focus{border-color:var(--ui-gold);box-shadow:0 0 0 3px rgba(212,160,48,.15);}
+#ctrl textarea{min-height:64px;line-height:1.5;}
+#ctrl select{appearance:none;-webkit-appearance:none;padding-right:30px;cursor:pointer;
+  background-image:linear-gradient(45deg,transparent 50%,#8a8196 50%),linear-gradient(135deg,#8a8196 50%,transparent 50%);
+  background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat;}
+#ctrl input[type=number]{padding:8px 6px;}
+#ctrl input[type=range]{accent-color:var(--ui-gold);}
+
+/* Title type chips */
+.tbtns{gap:6px;}
+.tbtn{font-family:Inter,sans-serif;font-size:12px;font-weight:600;letter-spacing:.02em;padding:6px 11px;border-radius:99px;background:transparent;}
+
+/* Class / paragon pick buttons */
+.g2,.g3{gap:6px;}
+.xbtn{font-family:Inter,sans-serif;font-size:12.5px;font-weight:500;padding:9px 6px;border-radius:7px;border:1px solid var(--ui-line2);background:var(--ui-field);color:var(--ui-text);}
+.xbtn:hover{border-color:var(--ui-sub);color:#fff;}
+.xbtn.on{background:#2a2238;border-color:#6b55a0;color:#fff;font-weight:700;}
+#tier2-wrap,#tier3-wrap,#paragon-wrap{margin-top:4px;}
+
+/* Add / small buttons */
+.add{font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;padding:9px;border-radius:7px;border:1px dashed var(--ui-line2);color:var(--ui-sub);margin-top:0;}
+.add:hover{border-color:var(--ui-gold);color:var(--ui-gold);background:rgba(212,160,48,.06);}
+.ub,.rb{width:28px;height:28px;border-radius:6px;font-size:12px;background:transparent;}
+.ub{border:1px solid var(--ui-line2);color:var(--ui-sub);}
+.rb{border:1px solid rgba(224,122,122,.3);color:var(--ui-red);}
+.rb:hover{background:rgba(224,122,122,.1);}
+.rc{background:var(--ui-field);border:1px solid var(--ui-line);border-radius:7px;padding:6px 8px;margin-bottom:5px;gap:7px;}
+.ip{width:28px;height:28px;border-radius:5px;border:1px solid var(--ui-line);background:#1a1720;}
+
+/* Panels built with inline styles in card-app.js (trait combos, equipment sets, stats):
+   lift their tiny Cinzel text and dark-purple hints to readable sizes and colours. */
+#ctrl [style*="Cinzel"]{font-family:Inter,sans-serif!important;letter-spacing:0!important;}
+#ctrl [style*="font-size:8px"]{font-size:12px!important;}
+#ctrl [style*="font-size:9px"]{font-size:12px!important;}
+#ctrl [style*="color:#3a3060"]{color:var(--ui-faint)!important;line-height:1.5;}
+#ctrl [style*="border:1px solid var(--border2)"]{border-radius:9px;overflow:hidden;}
+#ctrl [style*="background:rgba(0,0,0,.3);border-bottom"]{padding:8px 10px!important;background:#1a1720!important;}
+#combo-ctrl .rc span[style*="font-size:11px"]{font-size:13px!important;}
+
+/* Blueprint panel bits from blueprint.css */
+#ctrl .bp-hint{font-family:Inter,sans-serif;font-size:12px;color:var(--ui-faint);line-height:1.55;}
+#ctrl .bp-sub{border:1px solid var(--ui-line);background:#121016;border-radius:9px;padding:8px;gap:7px;}
+#ctrl .bp-item{border-top:1px solid var(--ui-line);padding-top:8px;gap:6px;}
+#ctrl .bp-item:first-child{border-top:none;padding-top:0;}
+#ctrl .bp-item-name{font-family:Inter,sans-serif;font-size:13px;font-weight:600;}
+#ctrl select.bp-sel{font-size:12.5px;padding:6px 28px 6px 8px;width:auto;}
+#ctrl .bp-stars{gap:8px;}
+#ctrl .bp-row{gap:6px;}
+
+/* ── PREVIEW AREA ── */
+#pv{background:
+  radial-gradient(circle at 1px 1px,rgba(255,255,255,.035) 1px,transparent 0) 0 0/22px 22px,
+  var(--ui-bg);
+  padding:16px 24px 40px;gap:12px;}
+#pv::-webkit-scrollbar{width:10px;height:10px;}
+#pv::-webkit-scrollbar-thumb{background:#2a2531;border-radius:10px;border:2px solid var(--ui-bg);}
+.zb{background:#121016;border:1px solid var(--ui-line);border-radius:10px;padding:6px 8px 6px 14px;gap:6px;}
+.zl{font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:var(--ui-text);}
+.zl-sub{font-weight:400;color:var(--ui-faint);margin-left:8px;}
+#bp-pv-hint{font-family:Inter,sans-serif!important;font-size:12.5px;color:var(--ui-sub)!important;align-self:flex-start;}
+.zbt{font-family:Inter,sans-serif;font-size:15px;width:30px;height:30px;border-radius:7px;border:1px solid var(--ui-line2);color:var(--ui-text);}
+.zbt:hover{border-color:var(--ui-sub);color:#fff;}
+.zbt.zfit{width:auto;padding:0 12px;font-size:12.5px;font-weight:600;}
+.zv{font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;color:var(--ui-sub);min-width:44px;font-variant-numeric:tabular-nums;}
+#sw{box-shadow:0 20px 60px rgba(0,0,0,.55);}
+
+/* ── PICKERS (floating) ── */
+.mtpicker,.itpicker{background:#17141c;border:1px solid var(--ui-line2);border-radius:12px;box-shadow:0 18px 48px rgba(0,0,0,.65);padding:12px;}
+.itpicker{width:360px;}
+.mtp-title,.itp-title{font-family:Inter,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--ui-gold);}
+.mtp-x,.itp-x{font-size:14px;border-radius:6px;padding:3px 7px;}
+.mtp-x:hover,.itp-x:hover{background:#26222d;}
+.mtp-ic,.itp-ic{border-radius:7px;border:1px solid var(--ui-line2);background:#0f0d13;}
+.mtp-opt:hover .mtp-ic,.itp-opt:hover .itp-ic{border-color:var(--ui-gold);}
+.mtp-lbl,.itp-lbl{font-family:Inter,sans-serif;font-size:10px;color:var(--ui-sub);line-height:1.25;}
+.itp-tier{font-family:Inter,sans-serif!important;}
+.itp-tab{font-family:Inter,sans-serif;font-size:12px;font-weight:600;letter-spacing:0;border-radius:6px;padding:5px 10px;border:1px solid var(--ui-line2);}
+.itp-empty{font-family:Inter,sans-serif;font-style:normal;font-size:12.5px;}
+.mtp-upload{font-family:Inter,sans-serif;font-size:12px;font-weight:600;letter-spacing:0;}
+.itp-catrow{gap:8px!important;}
+.itp-catbtn{font-family:Inter,sans-serif!important;border-radius:9px!important;}
+.itp-grid{scrollbar-width:thin;}
+
+/* ── PASSPHRASE GATE ── */
+#gate{background:var(--ui-bg)!important;font-family:Inter,sans-serif!important;}
+#gate > div:first-child{font-family:Cinzel,serif!important;font-size:26px!important;text-shadow:none!important;letter-spacing:.5px!important;}
+#gate > div:nth-child(2){font-family:Inter,sans-serif!important;font-size:12px!important;color:var(--ui-sub)!important;letter-spacing:.08em!important;}
+#gatePass{font-family:Inter,sans-serif!important;font-size:14px!important;border-radius:8px!important;border-color:var(--ui-line2)!important;background:var(--ui-field)!important;padding:10px 14px!important;}
+#gateForm button{font-family:Inter,sans-serif!important;font-size:13px!important;border-radius:8px!important;}
+#gateErr{font-family:Inter,sans-serif!important;font-size:12.5px!important;}
+
+/* Stat line-count boxes are tiny inline widths in card-app.js; give the digits room */
+#ctrl input[type=number]{width:48px!important;padding:8px 4px!important;text-align:center;flex-shrink:0;}
+#stat-caps-ctrl input[type=text],#stat-priority-ctrl input[type=text][style*="width:48px"]{width:64px!important;flex-shrink:0;}

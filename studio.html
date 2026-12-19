@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EHT Card Studio v3</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <link rel="stylesheet" href="card.css">
+<link rel="stylesheet" href="blueprint.css">
+<link rel="stylesheet" href="studio-ui.css">
 </head>
 <body>
 
@@ -44,19 +46,28 @@
 
 <!-- TOPBAR -->
 <div id="tb">
-  <div class="logo">⚔ EHT CARD STUDIO</div>
-  <div class="sep"></div>
-  <button class="btn btn-g" onclick="doExport()">⬇ EXPORT PNG</button>
-  <button class="btn btn-s" onclick="if(confirm('Reset?'))location.reload()">↺ RESET</button>
-  <button class="btn btn-s" onclick="saveBuild()">💾 SAVE</button>
-  <button class="btn btn-s" onclick="loadBuild()">📂 LOAD</button>
-  <span id="ok">✓ SAVED!</span>
+  <div class="logo"><span class="logo-mark">EHT</span> Card Studio</div>
+  <div id="bp-switch" class="seg" role="group" aria-label="Card layout">
+    <button class="lbtn on" data-l="a" onclick="setLayout('a')">Classic+</button>
+    <button class="lbtn" data-l="qg" onclick="setLayout('qg')">Quick Guide</button>
+    <button class="lbtn" data-l="fm" onclick="setLayout('fm')">Field Manual</button>
+  </div>
+  <label id="bp-clean-wrap" title="Clean mode: hides the OXO badge, crest and credit line, for game-wide blueprints">
+    <div class="tog" id="bp-clean-tog" onclick="setClean(!bp.clean)"></div>
+    <span class="tl">Clean mode</span>
+  </label>
+  <label id="bp-spr-wrap" title="Hunter sprites: shows the picked Paragon's male + female sprite on the card">
+    <div class="tog on" id="bp-spr-tog" onclick="setSprites(!bp.spritesOn)"></div>
+    <span class="tl">Sprites</span>
+  </label>
+  <div class="tb-space"></div>
+  <span id="ok">Saved</span>
   <div id="dual" style="display:none"></div>
-  <div class="sep"></div>
-  <button class="zbt btn-s" onclick="zoom(.1)">＋</button>
-  <span class="zv" id="zd">60%</span>
-  <button class="zbt btn-s" onclick="zoom(-.1)">－</button>
-  <button class="btn btn-s" style="padding:5px 10px;font-size:8px" onclick="zFit()">FIT</button>
+  <button class="btn btn-s" onclick="if(confirm('Reset the whole build?'))location.reload()">Reset</button>
+  <button class="btn btn-s" onclick="loadBuild()">Load</button>
+  <button class="btn btn-s" onclick="saveBuild()">Save</button>
+  <button class="btn btn-g" onclick="doExport()">Export PNG</button>
+  <span id="tb-zoom" style="display:none"><span class="zv" id="zd">60%</span></span>
 </div>
 
 <!-- CONTROLS -->
@@ -112,17 +123,21 @@
       <lbl>PARAGON (4TH CLASS)</lbl>
       <div class="g2" id="paragon-ctrl"></div>
     </div>
+    <div id="bp-tree-ctrl"></div>
   </div></div>
 
   <!-- Mount slot/equipment labels are fixed (Skill/Trait/OPT, Horseshoe/Saddle/Rein) — no need for a customization UI, but syncMounts() expects these ids to exist. -->
   <input type="hidden" id="mt0l"><input type="hidden" id="mt1l"><input type="hidden" id="mt2l">
   <input type="hidden" id="st0l"><input type="hidden" id="st1l"><input type="hidden" id="st2l">
 
+  <div class="cs"><div class="cs-h">MOUNT, RUNES &amp; VIRTUE</div><div class="cs-b" id="bp-mrv-ctrl"></div></div>
+
   <div class="cs"><div class="cs-h">TRAIT COMBOS</div><div class="cs-b">
     <div style="font-family:'Cinzel',serif;font-size:8px;color:#3a3060">Click a trait to level it up (0→5, wraps back to 0). 15 points per combo, max 5 traits.</div>
     <div id="combo-ctrl"></div>
     <button class="add" onclick="addCombo()">+ ADD COMBO (OR)</button>
   </div></div>
+
 
   <div class="cs"><div class="cs-h">EQUIPMENT SETS</div><div class="cs-b">
     <div id="eq-ctrl"></div>
@@ -138,7 +153,10 @@
     <datalist id="stat-name-suggestions"></datalist>
   </div></div>
 
-  <div class="cs"><div class="cs-h">BACKGROUND ART</div><div class="cs-b">
+  <div class="cs"><div class="cs-h">CARD TEXT</div><div class="cs-b" id="bp-ctrl"></div></div>
+
+  <!-- Background art / badge only applied to the old card (kept hidden as the data engine) -->
+  <div class="cs" style="display:none"><div class="cs-h">BACKGROUND ART</div><div class="cs-b">
     <button class="add" onclick="up('bg')">🖼 Upload Background Image</button>
     <button class="add" onclick="clrBg()">✕ Remove Background</button>
     <div><lbl>OVERLAY DARKNESS</lbl><input type="range" id="bkd" min="55" max="97" value="84" style="width:100%;accent-color:var(--gold)" oninput="setDark(this.value)"></div>
@@ -150,11 +168,11 @@
 <!-- PREVIEW -->
 <div id="pv">
   <div class="zb">
-    <span class="zl">PREVIEW — Click any icon box on card to upload image</span>
+    <span class="zl">Preview <span class="zl-sub">Edit everything in the left panel</span></span>
     <button class="zbt" onclick="zoom(.1)">＋</button>
     <span class="zv" id="zd2">60%</span>
     <button class="zbt" onclick="zoom(-.1)">－</button>
-    <button class="btn btn-s" style="padding:4px 9px;font-size:8px" onclick="zFit()">FIT</button>
+    <button class="zbt zfit" onclick="zFit()">Fit</button>
   </div>
   <div id="sw">
   <div id="card">
@@ -304,6 +322,9 @@
       </div>
     </div><!-- /ci -->
   </div><!-- /card -->
+  <div id="card-a" class="bpcard" style="display:none"></div>
+  <div id="card-qg" class="bpcard" style="display:none"></div>
+  <div id="card-fm" class="bpcard" style="display:none"></div>
   </div><!-- /sw -->
 </div><!-- /pv -->
 
@@ -338,5 +359,6 @@
 
 <script src="game-data.js"></script>
 <script src="card-app.js"></script>
+<script src="blueprint.js"></script>
 </body>
 </html>

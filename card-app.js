@@ -860,11 +860,20 @@ function zFit(){const w=document.getElementById('pv').clientWidth-40;Z=Math.min(
 async function doExport(){
   const b=document.querySelector('.btn-g');b.textContent='⏳ RENDERING...';b.disabled=true;
   try{
-    const c=document.getElementById('card');
-    const cv=await html2canvas(c,{scale:2,backgroundColor:'#14100a',useCORS:true,allowTaint:true,logging:false});
+    // studio.html can switch layouts (blueprint.js); mobile.html always exports the Classic card
+    const cardId=window.bpActiveCardId?bpActiveCardId():'card';
+    const c=document.getElementById(cardId);
+    const bgCol={'card-qg':'#100e14','card-fm':'#0e0c11'}[cardId]||'#14100a';
+    // render at 100% so the preview zoom doesn't shrink the PNG, then put the zoom back
+    const sw=document.getElementById('sw'),prevT=sw?sw.style.transform:'';
+    if(sw)sw.style.transform='none';
+    let cv;
+    try{cv=await html2canvas(c,{scale:2,backgroundColor:bgCol,useCORS:true,allowTaint:true,logging:false});}
+    finally{if(sw)sw.style.transform=prevT;}
     const a=document.createElement('a');
     const t=(document.getElementById('c-title').value||'build').replace(/\s+/g,'-').toLowerCase();
-    a.download=`EHT-${t}.png`;a.href=cv.toDataURL('image/png');a.click();
+    const suffix={'card-qg':'-quickguide','card-fm':'-fieldmanual'}[cardId]||'';
+    a.download=`EHT-${t}${suffix}.png`;a.href=cv.toDataURL('image/png');a.click();
     const ok=document.getElementById('ok');ok.style.opacity=1;setTimeout(()=>ok.style.opacity=0,2500);
   }catch(err){alert('Export error: '+err.message);}
   b.textContent='⬇ EXPORT PNG';b.disabled=false;
